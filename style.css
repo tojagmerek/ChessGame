@@ -32,3 +32,15 @@ body {
 .white {
     background-color: #EBE3D5;
 }
+
+.figure {
+    height: 7rem;
+    width: 7rem;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.black-rook {
+    background-image: url("images/figures/black-rook.png");
+}
